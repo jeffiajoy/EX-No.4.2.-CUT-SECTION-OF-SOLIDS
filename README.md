@@ -44,11 +44,11 @@ To create the solid model from given drawing and section the solid model
 ## OUTPUT:
 
 
-![Uploading Screenshot 2026-12-01 210514.png…]()
+<img width="1917" height="947" alt="Screenshot 2026-12-01 210514" src="https://github.com/user-attachments/assets/4bd9e0b2-7ef9-4c92-a9cd-afae406d8e4d" />
 
 
 
-![Uploading Screenshot 2026-12-01 211119.png…]()
+<img width="1005" height="711" alt="Screenshot 2026-12-01 211119" src="https://github.com/user-attachments/assets/fbe56daa-406f-4330-a98e-b37a7417eb34" />
 
 
 ## RESULT:
